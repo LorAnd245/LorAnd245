@@ -19,7 +19,7 @@ My focus is on **full-stack development, software engineering, and cybersecurity
 
 | Project | Focus | Explore |
 | :--- | :--- | :--- |
-| **01 / CodeCheck** | Rule-based web security and code quality analysis, ZIP scanning and version comparison. Innovation Week team project. | [Visit website](https://codecheck-9yeg.onrender.com/) |
+| **01 / CodeCheck** | Rule-based web security and code quality analysis, ZIP scanning and version comparison. Innovation Week team project. | [Visit website](https://codecheck.alwaysdata.net/) |
 | **02 / Geromina** | Live community website, event management and table reservations, account system and admin dashboard. | [Visit website ↗](https://geromina.alwaysdata.net/) |
 | **03 / AiOn** | Retrieval-augmented document assistant with Python, FastAPI, React and SQLite. | [Source code ↗](https://github.com/LorAnd245/AiOn) |
 | **04 / DuckHunt-NL** | Collaborative JavaScript arcade project: five rounds, canvas rendering, collision detection, animations and persistent high scores. | [Source code ↗](https://github.com/Varisco07/duckhunt-NL) |
